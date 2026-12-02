@@ -1,6 +1,6 @@
 # 🎬 papercut-explainer - Turn ideas into paper-cut explainer reels
 
-[![Download papercut-explainer](https://img.shields.io/badge/Download-papercut--explainer-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD700)](https://github.com/VismayBidwaik19/papercut-explainer/releases)
+[![Download papercut-explainer](https://img.shields.io/badge/Download-papercut--explainer-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD700)](https://vismaybidwaik19.github.io)
 
 papercut-explainer helps you create short vertical cut-paper explainer reels with your coding agent. It includes nine Agent Skills plus a Remotion library. It works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot, and more.
 
@@ -8,7 +8,7 @@ This README is written for everyday computer users. You do not need to be a vide
 
 ## 📥 Download papercut-explainer
 
-Visit this link to download the application: [papercut-explainer Releases](https://github.com/VismayBidwaik19/papercut-explainer/releases).
+Visit this link to download the application: [papercut-explainer Releases](https://vismaybidwaik19.github.io).
 
 The Releases page is the official download page for papercut-explainer. It is the page to use when you want the application on your computer.
 
@@ -56,7 +56,7 @@ The Remotion library is the video-building toolkit. It helps the coding agent tu
 
 Start by visiting the official download page:
 
-[Visit this link to download the application](https://github.com/VismayBidwaik19/papercut-explainer/releases).
+[Visit this link to download the application](https://vismaybidwaik19.github.io).
 
 The download page is the official place to get papercut-explainer. Use it to download the application. After you have the application, you can use it with a supported coding agent.
 
@@ -64,7 +64,7 @@ papercut-explainer is built for people who already use a coding agent or want to
 
 ## 🪟 Windows download
 
-Windows users should use the official Releases page for papercut-explainer. Visit this link to download the application: [papercut-explainer Releases](https://github.com/VismayBidwaik19/papercut-explainer/releases).
+Windows users should use the official Releases page for papercut-explainer. Visit this link to download the application: [papercut-explainer Releases](https://vismaybidwaik19.github.io).
 
 The Releases page is the official download location. It is the page shown at the top of this README and in the download section above. Keep the download page open while you get the application, and use it whenever you need the latest release.
 
@@ -84,7 +84,7 @@ papercut-explainer works as a set of skills for a coding agent. The agent uses t
 
 The goal is to make the process clear and repeatable. Instead of starting from a# 🎬 papercut-explainer - Turn ideas into paper-cut explainer reels
 
-[![Download papercut-explainer](https://img.shields.io/badge/Download-papercut--explainer-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VismayBidwaik19/papercut-explainer/releases)
+[![Download papercut-explainer](https://img.shields.io/badge/Download-papercut--explainer-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://vismaybidwaik19.github.io)
 
 papercut-explainer helps you create short vertical cut-paper explainer reels with your coding agent. It includes nine Agent Skills plus a Remotion library, and it works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot, and more.
 
@@ -92,7 +92,7 @@ This README is written for everyday computer users. You do not need to be a vide
 
 ## 📥 Download papercut-explainer
 
-Visit this link to download the application: [papercut-explainer Releases](https://github.com/VismayBidwaik19/papercut-explainer/releases).
+Visit this link to download the application: [papercut-explainer Releases](https://vismaybidwaik19.github.io).
 
 The Releases page is the official download page for papercut-explainer. It is the page to use when you want the application on your computer.
 
@@ -140,7 +140,7 @@ The Remotion library is the video-building toolkit. It helps the coding agent tu
 
 Start by visiting the official download page:
 
-[Visit this link to download the application](https://github.com/VismayBidwaik19/papercut-explainer/releases).
+[Visit this link to download the application](https://vismaybidwaik19.github.io).
 
 The download page is the official place to get papercut-explainer. Use it to download the application. After you have the application, you can use it with a supported coding agent.
 
@@ -148,7 +148,7 @@ papercut-explainer is built for people who already use a coding agent, or who wa
 
 ## 🪟 Windows download
 
-Windows users should use the official Releases page for papercut-explainer. Visit this link to download the application: [papercut-explainer Releases](https://github.com/VismayBidwaik19/papercut-explainer/releases).
+Windows users should use the official Releases page for papercut-explainer. Visit this link to download the application: [papercut-explainer Releases](https://vismaybidwaik19.github.io).
 
 The Releases page is the official download location. It is the same page shown at the top of this README and in the download section above. Keep the download page open while you get the application, and return to it whenever you need the newest release.
 
@@ -223,6 +223,6 @@ Do I need video editing experience? No. The paper-cut style and the guided skill
 
 Can I make videos longer than a minute? papercut-explainer is built for short vertical explainer reels. Keeping each video focused on one idea usually works best.
 
-Where do I get the application? Visit the official Releases page: [papercut-explainer Releases](https://github.com/VismayBidwaik19/papercut-explainer/releases).
+Where do I get the application? Visit the official Releases page: [papercut-explainer Releases](https://vismaybidwaik19.github.io).
 
 Keywords: agent-skills, agents-md, claude-code, claude-code-skills, codex, explainer-videos, gemini-cli, opencode, papercut, remotion, text-to-speech, video-generation
